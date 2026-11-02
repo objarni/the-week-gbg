@@ -357,7 +357,7 @@
     font-size:17px;
     color:var(--neutral);
   }
-  .fact-v a{color:var(--accent-dark);}
+  .fact-v a:not(.btn){color:var(--accent-dark);}
 
   /* ---------- Contact ---------- */
   .contact{
@@ -381,13 +381,31 @@
     max-width:640px;
     margin:0 auto 32px;
   }
+  .contact-people{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:24px 56px;
+  }
+  .contact-person{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+  }
+  .contact-name{
+    font-family:Inter,sans-serif;
+    font-weight:600;
+    font-size:16px;
+    color:var(--primary-light);
+  }
   .contact .mail{
     font-family:Inter,sans-serif;
     font-weight:800;
-    font-size:clamp(20px,3.2vw,32px);
+    font-size:clamp(16px,2.4vw,24px);
     color:#fff;
     text-decoration:none;
-    border-bottom:4px solid var(--primary);
+    border-bottom:3px solid var(--primary);
     word-break:break-all;
   }
   .contact .mail:hover{color:var(--primary-light);}
@@ -562,7 +580,7 @@
       </div>
       <div class="fact">
         <div class="fact-k">Anmälan</div>
-        <div class="fact-v"><a href="mailto:olof.bjarnason@gmail.com">olof.bjarnason@gmail.com</a></div>
+        <div class="fact-v"><a class="btn btn-orange" href="mailto:olof.bjarnason@gmail.com?subject=Anm%C3%A4lan%20november%202026">Anmäl dig</a></div>
       </div>
     </div>
   </div>
@@ -570,8 +588,17 @@
 
 <section class="contact">
   <h2>Intresserad?</h2>
-  <p>Skicka ett mejl så berättar jag mer om The Week och om du undrar över något. Välkommen!</p>
-  <a class="mail" href="mailto:olof.bjarnason@gmail.com?subject=Intresse%20november%202026">olof.bjarnason@gmail.com</a>
+  <p>Skicka ett mejl till någon av oss så berättar vi mer om The Week och svarar på dina frågor. Välkommen!</p>
+  <div class="contact-people">
+    <div class="contact-person">
+      <div class="contact-name">Olof Bjarnason</div>
+      <a class="mail" href="mailto:olof.bjarnason@gmail.com?subject=Intresse%20november%202026">olof.bjarnason@gmail.com</a>
+    </div>
+    <div class="contact-person">
+      <div class="contact-name">Erika Eliasson</div>
+      <a class="mail" href="mailto:eliasson.erika@outlook.com?subject=Intresse%20november%202026">eliasson.erika@outlook.com</a>
+    </div>
+  </div>
 </section>
 
 <footer class="container footer">
