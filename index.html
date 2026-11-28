@@ -489,6 +489,36 @@
     font-weight:800;
     color:var(--primary-dark);
   }
+  .overlay-tips{
+    margin:32px 0 24px;
+    background:var(--primary-background);
+    border-radius:20px;
+    padding:20px 24px;
+  }
+  .overlay-tips summary{
+    cursor:pointer;
+    font-weight:700;
+    color:var(--primary-dark);
+    font-size:18px;
+  }
+  .overlay-tips[open] summary{margin-bottom:12px;}
+  .overlay-tips .tips-note{
+    font-size:14px;
+    color:var(--neutral-80);
+    margin:0 0 12px;
+  }
+  .overlay-tips ol{
+    margin:0;
+    padding-left:22px;
+  }
+  .overlay-tips li{
+    font-size:17px;
+    line-height:1.5em;
+    margin-bottom:6px;
+    padding:0;
+    background:transparent;
+    border-radius:0;
+  }
 
   /* ---------- Responsive ---------- */
   @media (max-width:991px){
@@ -698,6 +728,22 @@
       </li>
     </ul>
     <p>Vi hoppas att träffa dig snart igen. Tillsammans skapar vi vägen till en levande framtid!</p>
+    <details class="overlay-tips">
+      <summary>De tio tipsen som nämndes på slutet av sista delen – klicka här</summary>
+      <p class="tips-note">De tio mest slagkraftiga åtgärderna (i ingen särskild ordning):</p>
+      <ol>
+        <li>Gå med i eller starta ett initiativ på din arbetsplats</li>
+        <li>Gå med i en grupp som bedriver aktivism</li>
+        <li>Rösta på alla nivåer de kommande tio åren på de mest ambitiösa klimatkandidaterna</li>
+        <li>Köp allt begagnat</li>
+        <li>Byt till grön el</li>
+        <li>Isolera ditt hem eller din lägenhet</li>
+        <li>Satsa på mindre kött och mer växter</li>
+        <li>Flytta din bank och eventuella placeringar så att de gynnar regeneration</li>
+        <li>Byt till kollektivtrafik, cykel eller elbil</li>
+        <li>Sluta flyga (eller minska med 80&nbsp;%)</li>
+      </ol>
+    </details>
     <div style="text-align:center;margin:24px 0;">
       <img src="https://live.staticflickr.com/3092/3598413391_8ab1f360ff_b.jpg" alt="Camp Fire" style="max-width:100%;border-radius:20px;" />
       <p class="attribution">"<a rel="noopener noreferrer" href="https://www.flickr.com/photos/17809872@N00/3598413391">Camp Fire</a>" by <a rel="noopener noreferrer" href="https://www.flickr.com/photos/17809872@N00">charlesdyer</a> is licensed under <a rel="noopener noreferrer" href="https://creativecommons.org/licenses/by-sa/2.0/?ref=openverse">CC BY-SA 2.0 <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /></a>.</p>
